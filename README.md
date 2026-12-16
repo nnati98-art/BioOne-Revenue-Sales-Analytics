@@ -27,6 +27,16 @@ The results presented here reflect our collective work.
 - **Power BI and Dashboarding:** Creating visualizations and presenting business KPIs. See the [Power BI Dashboard](BI-ONE%20DASH%20BOARD.pbix) and [Dashboard PDF](BI-ONE%20DASH%20BOARD.pdf).
 - **Business Analysis and Data Storytelling:** Interpreting findings and developing practical recommendations. See the [Final Presentation](BioOne_Final_Presentation.pptx).
 - **Teamwork and Professional Communication:** Collaborating with classmates and an industry partner to understand business needs and communicate results.
+## How to Navigate the Repository
+
+| File | Description |
+| --- | --- |
+| [Power BI Dashboard] | Interactive dashboard developed to visualize business performance and key indicators. |
+| [Dashboard PDF] | PDF version of the dashboard for easy access and review. |
+| [Final Presentation] | Summary of the project, analytical findings, and business recommendations. |
+| [Final Report] | Detailed documentation of the methodology, data preparation, findings, and conclusions. |
+
+The original raw dataset and Python notebook are not included separately in this repository. The final report explains the analytical process and methodology used throughout the project.
 
 ## Project Highlights
 
